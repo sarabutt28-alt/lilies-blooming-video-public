@@ -1,7 +1,7 @@
 # Pixel-Formed Lilies
 
-A cinematic 3D lily animation by @sarabutt28-alt. Pixels gather to build the closed blooms, which open when the plant is complete.
+A cinematic 3D lily animation by @sarabutt28-alt, with larger flowers and realistic leaf and petal detail.
 
-## Watch the video
+## Watch / copy video link
 
-https://raw.githubusercontent.com/sarabutt28-alt/lilies-blooming-video-public/main/lilies-realistic-3d-no-extra-buds.webm
+https://raw.githubusercontent.com/sarabutt28-alt/lilies-blooming-video-public/main/lilies-large-screen-blooms.webm
